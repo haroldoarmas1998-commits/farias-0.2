@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- Estricta Optimización SEO Local para Cincinnati & NKY -->
+  <title>Farias Contracting | Real Craft. Real Results. Done Right.</title>
+  <meta name="description" content="Farias Contracting LLC offers premium residential remodeling, professional painting, seamless drywall, and home handyman services across Cincinnati, OH and Northern Kentucky (NKY)." />
+  <meta name="keywords" content="Farias Contracting, general contractor Cincinnati, home remodeling NKY, handyman services Fort Wright, professional painting Ohio, drywall contractor Cincinnati, local handyman NKY" />
+  <meta name="robots" content="index, follow" />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* Global Reset & Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #0b0d12;
+      color: #f3f4f6;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Dynamic Construction Blueprint Background */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0; width: 100vw; height: 100vh;
+      background-image: 
+        linear-gradient(rgba(212, 175, 55, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(212, 175, 55, 0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+      z-index: -2;
+      pointer-events: none;
+    }
+
+    :root {
+      --brand-orange: #f26522;
+      --gold-premium: #d4af37;
+      --bg-dark: #0b0d12;
+      --card-surface: rgba(18, 22, 32, 0.85);
+      --border-subtle: rgba(214, 175, 55, 0.25);
+      --text-muted: #9ca3af;
+      --whatsapp-green: #25d366;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Oswald', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: #ffffff;
+    }
+
+    p {
+      color: var(--text-muted);
+      line-height: 1.7;
+      font-weight: 300;
+    }
+
+    a { text-decoration: none; transition: all 0.3s ease; }
+
+    /* Dynamic Moving Backdrop Glows */
+    .moving-glow {
+      position: fixed;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(242,101,34,0.08) 0%, transparent 70%);
+      top: -10%; left: -10%;
+      z-index: -1;
+      border-radius: 50%;
+      animation: drift 18s infinite alternate ease-in-out;
+      pointer-events: none;
+    }
+
+    .moving-glow-2 {
+      position: fixed;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(214,175,55,0.06) 0%, transparent 70%);
+      bottom: -10%; right: -10%;
+      z-index: -1;
+      border-radius: 50%;
+      animation: drift 24s infinite alternate-reverse ease-in-out;
+      pointer-events: none;
+    }
+
+    @keyframes drift {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(150px, 80px) scale(1.2); }
+    }
+
+    /* Header Navigation */
+    .navbar {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 100;
+      background: rgba(11, 13, 18, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+    }
+
+    .logo {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #fff;
+      font-family: 'Oswald', sans-serif;
+    }
+    .logo-highlight { color: var(--brand-orange); }
+
+    .nav-links a {
+      color: #e5e7eb;
+      margin-right: 30px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .nav-links a:hover { color: var(--gold-premium); text-shadow: 0 0 8px rgba(212,175,55,0.4); }
+
+    .btn-quote-header {
+      background: transparent;
+      border: 1px solid var(--brand-orange);
+      color: var(--brand-orange);
+      padding: 10px 22px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .btn-quote-header:hover {
+      background: var(--brand-orange);
+      color: #fff;
+      box-shadow: 0 0 15px rgba(242,101,34,0.4);
+    }
+
+    /* Hero Section with Parallax Industrial Texture */
+    .hero-section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 140px 40px 80px 40px;
+      max-width: 1300px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .hero-container {
+      display: grid;
+      grid-template-cols: 1.1fr 0.9fr;
+      gap: 50px;
+      align-items: center;
+      z-index: 2;
+    }
+
+    .sub-tag {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold-premium);
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+    .orange-dot { color: var(--brand-orange); margin-right: 5px; }
+
+    .main-headline {
+      font-size: 4.2rem;
+      line-height: 1.05;
+      margin-bottom: 25px;
+      text-shadow: 2px 4px 10px rgba(0,0,0,0.7);
+    }
+
+    .hero-description {
+      font-size: 1.1rem;
+      margin-bottom: 35px;
+      max-width: 540px;
+    }
+
+    .hero-cta-group { display: flex; gap: 15px; }
+    .btn-orange { background: var(--brand-orange); color: #fff; padding: 16px 32px; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; border: none; cursor: pointer; }
+    .btn-orange:hover { background: #fff; color: var(--brand-orange); transform: scale(1.02); }
+    .btn-outline { background: transparent; border: 1px solid rgba(255,255,255,0.2); color: #fff; padding: 16px 32px; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+    .btn-outline:hover { border-color: var(--gold-premium); color: var(--gold-premium); background: rgba(255,255,255,0.02); }
+
+    /* Hero Image Collage with Hover Parallax Shift */
+    .image-grid {
+      display: grid;
+      grid-template-cols: 1fr 1fr;
+      gap: 15px;
+    }
+    .grid-item {
+      position: relative;
+      background: #1a1e29;
+      border: 1px solid var(--border-subtle);
+      overflow: hidden;
+      height: 220px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    }
+    .grid-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.75;
+      transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+    .grid-item:hover img { transform: scale(1.08) rotate(1deg); opacity: 0.9; }
+    
+    .img-overlay-text {
+      position: absolute;
+      padding: 15px;
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.95rem;
+      line-height: 1.2;
+      color: #fff;
+      z-index: 2;
+      background: rgba(11,13,18,0.4);
+      backdrop-filter: blur(2px);
+    }
+    .text-left-top { top: 0; left: 0; border-bottom-right-radius: 4px; }
+    .text-center { top: 35%; width: 100%; text-align: center; }
+    .text-left-bottom { bottom: 0; left: 0; border-top-right-radius: 4px; }
+    .text-center-bottom { bottom: 10px; width: 100%; text-align: center; }
+    .img-overlay-text .highlight { color: var(--gold-premium); }
+
+    /* Trust Badges Strip */
+    .trust-badges {
+      background: rgba(18, 22, 32, 0.9);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 30px;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 20px;
+      position: relative;
+    }
+    .badge-item {
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #e5e7eb;
+    }
+
+    /* Section Global Titles */
+    .section-title-wrap { text-align: center; margin-bottom: 50px; }
+    .section-headline { font-size: 2.5rem; margin-bottom: 15px; text-shadow: 0 4px 8px rgba(0,0,0,0.5); }
+    .section-subtext { font-size: 1rem; max-width: 600px; margin: 0 auto; }
+
+    /* Trades / Services Section */
+    .trades-section, .process-section, .reviews-section, .gallery-section, .map-section {
+      padding: 90px 40px;
+      max-width: 1300px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .trades-grid {
+      display: grid;
+      grid-template-cols: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 25px;
+    }
+    .trade-card {
+      background: var(--card-surface);
+      backdrop-filter: blur(6px);
+      border: 1px solid var(--border-subtle);
+      padding: 35px 25px;
+      transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+    .trade-card:hover { 
+      transform: translateY(-8px); 
+      border-color: var(--brand-orange); 
+      box-shadow: 0 15px 30px rgba(242,101,34,0.15);
+    }
+    .trade-icon { font-size: 2rem; margin-bottom: 20px; transition: transform 0.3s; }
+    .trade-card:hover .trade-icon { transform: scale(1.2) rotate(-5deg); }
+    .trade-card h3 { font-size: 1.3rem; margin-bottom: 12px; }
+
+    /* Project Pricing Estimator Widget with Structural Contrast Background */
+    .estimator-box-new {
+      background: linear-gradient(135deg, rgba(18, 22, 32, 0.95) 0%, rgba(10, 12, 18, 0.95) 100%), 
+                  url('https://images.unsplash.com/photo-1590069261209-f8e9b8642343?auto=format&fit=crop&w=600&q=80');
+      background-blend-mode: overlay;
+      background-size: cover;
+      border: 1px solid var(--border-subtle);
+      padding: 50px;
+      margin: 30px auto;
+      display: grid;
+      grid-template-cols: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    }
+    .form-group-new { margin-bottom: 20px; }
+    .form-group-new label { display: block; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: var(--gold-premium); margin-bottom: 8px; letter-spacing: 0.05em; }
+    .form-control-new { width: 100%; background: #0b0d12; border: 1px solid rgba(255,255,255,0.15); padding: 14px; color: #fff; font-family: inherit; font-size: 0.95rem; }
+    .form-control-new:focus { outline: none; border-color: var(--brand-orange); }
+    .calc-display-new { background: rgba(11, 13, 18, 0.9); border: 1px solid var(--border-subtle); padding: 35px; text-align: center; backdrop-filter: blur(4px); }
+    .btn-calc-wa { width: 100%; background: var(--brand-orange); color: #fff; border: none; padding: 16px; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; cursor: pointer; transition: all 0.3s; margin-top: 10px; }
+    .btn-calc-wa:hover { background: #fff; color: #000; transform: translateY(-2px); box-shadow: 0 5px 15px rgba(255,255,255,0.2); }
+
+    /* Process Section Steps */
+    .process-list {
+      display: grid;
+      grid-template-cols: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 30px;
+    }
+    .process-step { display: flex; gap: 20px; background: rgba(255,255,255,0.01); padding: 20px; border: 1px solid transparent; transition: all 0.3s; }
+    .process-step:hover { background: rgba(255,255,255,0.02); border-color: rgba(212,175,55,0.1); }
+    .step-num { font-family: 'Oswald', sans-serif; font-size: 2.2rem; color: var(--brand-orange); line-height: 1; transition: transform 0.3s; }
+    .process-step:hover .step-num { transform: scale(1.1); }
+    .process-step h3 { font-size: 1.2rem; margin-bottom: 10px; }
+
+    /* Approach Section Custom Box overlaid with Industrial Texture */
+    .approach-section { padding: 60px 40px; max-width: 1300px; margin: 0 auto; }
+    .approach-box { 
+      background: linear-gradient(rgba(18, 22, 32, 0.92), rgba(18, 22, 32, 0.92)), 
+                  url('https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=1000&q=80');
+      background-size: cover;
+      background-position: center;
+      border: 1px solid var(--border-subtle); 
+      padding: 60px; 
+      max-width: 950px; 
+      margin: 0 auto;
+      box-shadow: 0 30px 50px rgba(0,0,0,0.6);
+    }
+    .approach-box p { font-size: 1.1rem; margin: 20px 0; }
+    .approach-list { list-style: none; margin-top: 25px; }
+    .approach-list li { margin-bottom: 12px; font-size: 0.95rem; color: #e5e7eb; }
+
+    /* Reviews Section Elements */
+    .reviews-grid { display: grid; grid-template-cols: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+    .review-card { background: var(--card-surface); border: 1px solid var(--border-subtle); padding: 35px; box-shadow: 0 10px 20px rgba(0,0,0,0.3); }
+    .review-text { font-style: italic; font-size: 0.95rem; margin-bottom: 20px; color: #e5e7eb; }
+    .review-author { font-weight: 600; color: #fff; }
+    .review-project { font-size: 0.8rem; color: var(--gold-premium); text-transform: uppercase; margin-top: 2px; }
+
+    /* Gallery/Portfolio Section Elements */
+    .gallery-grid { display: grid; grid-template-cols: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+    .gallery-card { background: var(--card-surface); border: 1px solid var(--border-subtle); padding: 20px; box-shadow: 0 15px 30px rgba(0,0,0,0.4); }
+    .gallery-card h3 { font-size: 1.1rem; margin-bottom: 15px; letter-spacing: 0.05em; text-align: center; }
+    .split-view { display: grid; grid-template-cols: 1fr 1fr; gap: 10px; }
+    .pane { position: relative; height: 180px; overflow: hidden; }
+    .pane img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+    .pane:hover img { transform: scale(1.05); }
+    .badge-pane { position: absolute; top: 8px; left: 8px; background: #333; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; padding: 4px 8px; color: #fff; z-index: 2; }
+    .panel-after { background: var(--brand-orange); }
+
+    /* Contact Form & Messaging Hub Section over Brick Layer Accent Background */
+    .contact-section { padding: 90px 40px; max-width: 1300px; margin: 0 auto; }
+    .contact-grid { 
+      display: grid; 
+      grid-template-cols: 1fr 1fr; 
+      gap: 50px; 
+      background: linear-gradient(rgba(18, 22, 32, 0.95), rgba(18, 22, 32, 0.95)), 
+                  url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80'); /* Textura de ladrillo sutil limpia */
+      background-size: cover;
+      border: 1px solid var(--border-subtle); 
+      padding: 50px; 
+      box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+    }
+    .contact-info-side .section-headline { font-size: 2.2rem; margin-bottom: 15px; }
+    .contact-sub { margin-bottom: 30px; }
+    .direct-meta p { font-size: 1.05rem; margin-bottom: 12px; color: #fff; font-weight: 500; }
+
+    /* Channels Grid ("Stupidly Easy") */
+    .easy-cta-grid { display: grid; grid-template-cols: 1fr 1fr; gap: 12px; margin-top: 25px; }
+    .easy-btn { padding: 14px; font-size: 0.78rem; font-weight: 700; text-transform: uppercase; display: flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid rgba(255,255,255,0.1); color: #fff; transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1); }
+    .easy-btn:hover { transform: translateY(-2px); }
+    .btn-wa-green { background: rgba(37, 211, 102, 0.08); border-color: rgba(37, 211, 102, 0.3); color: var(--whatsapp-green); }
+    .btn-wa-green:hover { background: var(--whatsapp-green); color: #000; box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3); }
+    .btn-direct-phone { background: rgba(214, 175, 55, 0.08); border-color: rgba(214, 175, 55, 0.3); color: var(--gold-premium); }
+    .btn-direct-phone:hover { background: var(--gold-premium); color: #0a0c10; box-shadow: 0 5px 15px rgba(214,175,55,0.3); }
+
+    /* Social Media Widget */
+    .social-links-wrap { margin-top: 30px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 20px; }
+    .social-links-wrap p { font-size: 0.75rem; text-transform: uppercase; color: var(--gold-premium); margin-bottom: 10px; letter-spacing: 0.05em; }
+    .social-flex { display: flex; gap: 15px; }
+    .social-item { color: #9ca3af; font-size: 0.85rem; }
+    .social-item:hover { color: var(--brand-orange); }
+
+    /* Form Fields Styling */
+    .quote-form input[type="text"], .quote-form textarea { width: 100%; background: #0b0d12; border: 1px solid rgba(255,255,255,0.15); padding: 15px; color: #fff; font-family: inherit; margin-bottom: 15px; font-size: 0.95rem; }
+    .quote-form input:focus, .quote-form textarea:focus { outline: none; border-color: var(--brand-orange); }
+    .form-row-2 { display: grid; grid-template-cols: 1fr 1fr; gap: 15px; }
+    .btn-submit { width: 100%; background: var(--brand-orange); color: #fff; border: none; padding: 16px; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; cursor: pointer; transition: all 0.3s; }
+    .btn-submit:hover { background: #fff; color: #000; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(242,101,34,0.3); }
+    .form-disclaimer { display: block; font-size: 0.75rem; color: #6b7280; margin-top: 10px; text-align: center; }
+
+    /* Service Area Map & GMB Integration Box */
+    .map-container { border: 1px solid var(--border-subtle); height: 450px; box-shadow: 0 15px 30px rgba(0,0,0,0.4); }
+    .gmb-strip { max-width: 1100px; margin: 40px auto 0 auto; background: var(--card-surface); border: 1px solid var(--border-subtle); padding: 35px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 10px 25px rgba(0,0,0,0.3); }
+    .gmb-strip h4 { font-size: 1.3rem; margin: 4px 0 8px 0; }
+    .gmb-btn { background: var(--gold-premium); color: #0a0c10; font-weight: 700; padding: 14px 26px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    .gmb-btn:hover { background: #fff; transform: translateY(-1px); }
+
+    /* Main Site Footer */
+    .main-footer { border-top: 1px solid var(--border-subtle); padding: 40px; text-align: center; background: #07080d; font-size: 0.85rem; position: relative; z-index: 5; }
+    .copyright { color: #52525b; margin-top: 8px; }
+
+    /* AI Intelligent Chat Widget Window Box */
+    .ai-chat-bubble { position: fixed; bottom: 30px; right: 30px; width: 60px; height: 60px; background: var(--gold-premium); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.6rem; color: #0a0c10; cursor: pointer; box-shadow: 0 10px 25px rgba(214,175,55,0.4); z-index: 1000; transition: transform 0.3s; }
+    .ai-chat-bubble:hover { transform: scale(1.1) rotate(5deg); }
+    .ai-chat-window { position: fixed; bottom: 105px; right: 30px; width: 380px; height: 500px; background: #121620; border: 1px solid var(--gold-premium); box-shadow: 0 20px 45px rgba(0,0,0,0.8); z-index: 1000; display: none; flex-direction: column; }
+    .chat-header { background: var(--gold-premium); color: #0a0c10; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; }
+    .chat-header h4 { font-size: 0.85rem; font-weight: 700; }
+    .chat-body { flex: 1; padding: 15px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; background: #0b0d12; }
+    .chat-message { padding: 10px 14px; font-size: 0.85rem; line-height: 1.5; border-radius: 2px; }
+    .msg-bot { background: rgba(255,255,255,0.03); color: #f3f4f6; align-self: flex-start; border-left: 2px solid var(--gold-premium); }
+    .msg-user { background: var(--gold-premium); color: #0a0c10; align-self: flex-end; }
+    .chat-footer { padding: 12px; border-top: 1px solid rgba(212, 175, 55, 0.2); display: flex; gap: 8px; background: #121620; }
+    .chat-input { flex: 1; background: rgba(255,255,255,0.02); border: 1px solid rgba(212, 175, 55, 0.2); padding: 10px 14px; color: white; font-family: inherit; font-size: 0.88rem; }
+    .chat-input:focus { border-color: var(--brand-orange); outline: none; }
+    .chat-send-btn { background: var(--gold-premium); color: #0a0c10; border: none; padding: 0 16px; cursor: pointer; font-weight: 700; text-transform: uppercase; font-size: 0.75rem; }
+
+    /* Responsive Mobile Adaptive Breakdown */
+    @media (max-width: 900px) {
+      .navbar { padding: 15px 20px; }
+      .nav-links { display: none; }
+      .hero-section { padding: 120px 20px 60px 20px; }
+      .hero-container { grid-template-cols: 1fr; text-align: center; gap: 40px; }
+      .main-headline { font-size: 2.8rem; }
+      .hero-description { margin: 0 auto 30px auto; }
+      .hero-cta-group { justify-content: center; }
+      .image-grid { max-width: 500px; margin: 0 auto; }
+      .estimator-box-new { grid-template-cols: 1fr; padding: 25px; gap: 25px; }
+      .contact-grid { grid-template-cols: 1fr; padding: 30px; gap: 40px; }
+      .easy-cta-grid { grid-template-cols: 1fr; }
+      .gmb-strip { flex-direction: column; gap: 20px; text-align: center; }
+      .ai-chat-window { width: calc(100% - 40px); right: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Dynamic Ambient Moving Vector Lights -->
+  <div class="moving-glow"></div>
+  <div class="moving-glow-2"></div>
+
+  <!-- Header Navigation -->
+  <header class="navbar">
+    <div class="logo">
+      <span class="logo-icon">🔨</span> Farias <span class="logo-highlight">Contracting</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#estimador">Pricing Estimator</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#approach">Our Approach</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#gallery">Portfolio</a>
+    </nav>
+    <a href="#contact" class="btn-quote-header">Get a Quote</a>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-container">
+      
+      <!-- Left Content Column -->
+      <div class="hero-text-side">
+        <div class="sub-tag">
+          <span class="orange-dot">•</span> Serving homeowners with honest tradesmanship
+        </div>
+        <h1 class="main-headline">
+          REAL CRAFT.<br>
+          REAL RESULTS.<br>
+          DONE RIGHT.
+        </h1>
+        <p class="hero-description">
+          Quality painting, remodeling, drywall, and electrical work. We show up on time, treat your home with respect, and leave it better than we found it.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#contact" class="btn-orange">Request a Free Quote</a>
+          <a href="#services" class="btn-outline">View Our Services</a>
+        </div>
+      </div>
+
+      <!-- Right Media Column (Grid Image Collage) -->
+      <div class="hero-image-side">
+        <div class="image-grid">
+          <div class="grid-item">
+            <img src="painting-after.jpg?v=1.3" alt="Painting Work" />
+            <div class="img-overlay-text text-left-top">HIGH REACH,<br><span class="highlight">EXPECTATIONS.</span></div>
+          </div>
+          <div class="grid-item">
+            <img src="deck-after.jpg?v=1.3" alt="Remodeling Work" />
+            <div class="img-overlay-text text-center">THE<br>"BETTER BUILT"<br>PROMISE.</div>
+          </div>
+          <div class="grid-item">
+            <img src="crew-1.jpg?v=1.3" alt="Our Crew in Action" />
+            <div class="img-overlay-text text-left-bottom">EVERY<br>DETAIL<br>COUNTS.</div>
+          </div>
+          <div class="grid-item">
+            <img src="gutter-after.jpg?v=1.3" alt="Gutter Work" />
+            <div class="img-overlay-text text-center-bottom">DONE RIGHT.<br>FIRST TIME.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Badges / Trust Markers -->
+  <section class="trust-badges">
+    <div class="badge-item">🛡️ Fully Licensed & Insured</div>
+    <div class="badge-item">🏅 15+ Years Experience</div>
+    <div class="badge-item">💰 Transparent Pricing</div>
+    <div class="badge-item">✨ Clean Workspace Guarantee</div>
+  </section>
+
+  <!-- Trades Section -->
+  <section id="services" class="trades-section">
+    <div class="section-title-wrap">
+      <h2 class="section-headline">TRADES WE MASTER.</h2>
+      <p class="section-subtext">We focus on what we do best, delivering uncompromising quality on every job, big or small.</p>
+    </div>
+    
+    <div class="trades-grid">
+      <div class="trade-card">
+        <div class="trade-icon">🎨</div>
+        <h3>Painting</h3>
+        <p>Crisp lines, smooth finishes, and premium materials. Interior and exterior painting that transforms your space.</p>
+      </div>
+      <div class="trade-card">
+        <div class="trade-icon">🔨</div>
+        <h3>Remodeling</h3>
+        <p>From kitchens to bathrooms, we handle full tear-downs and rebuilds with an eye for structural integrity and aesthetic detail.</p>
+      </div>
+      <div class="trade-card">
+        <div class="trade-icon">🧱</div>
+        <h3>Drywall</h3>
+        <p>Seamless hanging, taping, and finishing. No visible joints, just perfectly smooth walls ready for paint.</p>
+      </div>
+      <div class="trade-card">
+        <div class="trade-icon">⚡</div>
+        <h3>Electrical</h3>
+        <p>Safe, up-to-code electrical work. Lighting installations, panel upgrades, and reliable wiring solutions.</p>
+      </div>
+      <!-- Home & Handyman Services Pilar -->
+      <div class="trade-card" style="border-top: 2px solid var(--gold-premium);">
+        <div class="trade-icon">🏠</div>
+        <h3>Home & Handyman</h3>
+        <p>Efficient residential repairs, precision installations, and premium home touch-ups built to last securely.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Project Pricing Estimator Section -->
+  <section id="estimador" style="padding: 60px 20px; max-width: 1200px; margin: 0 auto;">
+    <div class="section-title-wrap" style="text-align: center; margin-bottom: 40px;">
+      <h2 class="section-headline">PROJECT COST ESTIMATOR</h2>
+      <p class="section-subtext">Get an instant mathematical baseline projection for your next remodeling or repair scope.</p>
+    </div>
+
+    <div class="estimator-box-new">
+      <div class="estimator-inputs-new">
+        <div class="form-group-new">
+          <label for="project-type">Project Type & Finish Tier</label>
+          <select id="project-type" class="form-control-new">
+            <option value="Home & Handyman Services" data-rate="25">Home & Handyman Services ($25 / sqft)</option>
+            <option value="Standard Residential Remodeling" data-rate="45">Standard Residential Remodeling ($45 / sqft)</option>
+            <option value="Commercial Construction / Offices" data-rate="65">Commercial Construction / Offices ($65 / sqft)</option>
+            <option value="Premium Custom Luxury Finishes" data-rate="95" selected>Premium Custom Luxury Finishes ($95 / sqft)</option>
+          </select>
+        </div>
+
+        <div class="form-group-new">
+          <label for="sqft-area">Estimated Area (Square Feet - SqFt)</label>
+          <input type="number" id="sqft-area" class="form-control-new" min="50" max="20000" value="1200">
+        </div>
+
+        <button onclick="sendContractingQuote()" class="btn-calc-wa">
+          Request Estimate Breakdown via WhatsApp
+        </button>
+      </div>
+
+      <div class="calc-display-new">
+        <span style="font-size: 0.75rem; text-transform: uppercase; color: #9ca3af; letter-spacing: 0.1em; display:block;">Projected Base Investment</span>
+        <h3 id="project-total" style="color: var(--gold-premium); font-size: 2.5rem; margin: 15px 0; font-family: 'Oswald', sans-serif;">$114,000.00</h3>
+        <p style="font-size: 0.8rem; color: #6b7280;">*Includes master labor, field operations management, and premium code-certified materials.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section id="how-it-works" class="process-section">
+    <div class="section-title-wrap">
+      <h2 class="section-headline">HOW WE WORK.</h2>
+      <p class="section-subtext">No surprises, no hidden fees. Just a straightforward process designed to respect your time and home.</p>
+    </div>
+
+    <div class="process-list">
+      <div class="process-step">
+        <div class="step-num">01</div>
+        <div class="step-content">
+          <h3>The Walkthrough</h3>
+          <p>We visit your home to assess the space, discuss your goals, and identify any potential challenges early.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">02</div>
+        <div class="step-content">
+          <h3>Clear Quote</h3>
+          <p>You receive a detailed, line-item estimate. The price we quote is the price you pay for the agreed scope.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">03</div>
+        <div class="step-content">
+          <h3>The Work</h3>
+          <p>We arrive on time, protect your belongings, and execute the job to the highest standards.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-num">04</div>
+        <div class="step-content">
+          <h3>Final Polish</h3>
+          <p>We clean up thoroughly, walk through the finished project with you, and ensure you're completely satisfied.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Approach Section -->
+  <section id="approach" class="approach-section">
+    <div class="approach-box">
+      <h2 class="section-headline">NOT A CORPORATE OUTFIT.<br>JUST HONEST HARD WORK.</h2>
+      <p>When you hire Farias Contracting, you get Farias.</p>
+      <p>We believe a home is your most valuable asset. Our approach is simple: we communicate clearly, we respect your property, and we build things to last.</p>
+      <ul class="approach-list">
+        <li>👉 Direct communication from quote to completion</li>
+        <li>👉 Immaculate cleanup at the end of every day</li>
+        <li>👉 No cutting corners on materials or prep work</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="reviews-section">
+    <div class="section-title-wrap">
+      <h2 class="section-headline">WORD ON THE STREET.</h2>
+      <p class="section-subtext">Don't just take our word for it. Hear from homeowners who trusted us with their spaces.</p>
+    </div>
+
+    <div class="reviews-grid">
+      <div class="review-card">
+        <p class="review-text">"The kind of contractor you tell your neighbors about. They remodeled our entire kitchen and the attention to detail was incredible. Zero mess left behind."</p>
+        <div class="review-author">Sarah M.</div>
+        <div class="review-project">Kitchen Remodel</div>
+      </div>
+      <div class="review-card">
+        <p class="review-text">"Farias fixed electrical issues three other guys couldn't figure out. Showed up exactly when he said he would, explained the problem clearly, and charged a fair price."</p>
+        <div class="review-author">David L.</div>
+        <div class="review-project">Electrical Repair</div>
+      </div>
+      <div class="review-card">
+        <p class="review-text">"We had our entire interior painted and new drywall put up in the basement. The walls are flawless. It feels like a brand new house."</p>
+        <div class="review-author">The Martinez Family</div>
+        <div class="review-project">Drywall & Painting</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="gallery-section">
+    <div class="section-title-wrap">
+      <h2 class="section-headline">PROVEN RESULTS.</h2>
+      <p class="section-subtext">Real transformations. We bring precision, clean lines, and expert tradesmanship to every project.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <!-- Project 1: Painting -->
+      <div class="gallery-card">
+        <h3>Interior Painting</h3>
+        <div class="split-view">
+          <div class="pane">
+            <span class="badge-pane">Before</span>
+            <img src="painting-before.jpg?v=1.3" alt="Room prep work before painting" />
+          </div>
+          <div class="pane">
+            <span class="badge-pane panel-after">After</span>
+            <img src="painting-after.jpg?v=1.3" alt="Finished professional blue paint job" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2: Deck Restoration -->
+      <div class="gallery-card">
+        <h3>Deck Repair & Staining</h3>
+        <div class="split-view">
+          <div class="pane">
+            <span class="badge-pane">Before</span>
+            <img src="deck-before.jpg?v=1.3" alt="Weathered deck before reconstruction" />
+          </div>
+          <div class="pane">
+            <span class="badge-pane panel-after">After</span>
+            <img src="deck-after.jpg?v=1.3" alt="Beautifully rebuilt and stained deck" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3: Gutter Cleaning -->
+      <div class="gallery-card">
+        <h3>Gutter Maintenance</h3>
+        <div class="split-view">
+          <div class="pane">
+            <span class="badge-pane">Before</span>
+            <img src="gutter-before.jpg?v=1.3" alt="Gutter clogged with debris" />
+          </div>
+          <div class="pane">
+            <span class="badge-pane panel-after">After</span>
+            <img src="gutter-after.jpg?v=1.3" alt="Cleaned and clear gutter system" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form Section -->
+  <section id="contact" class="contact-section">
+    <div class="contact-grid">
+      <div class="contact-info-side">
+        <h2 class="section-headline">LET'S TALK ABOUT YOUR PROJECT.</h2>
+        <p class="contact-sub">Fill out the form to request a free, no-obligation quote. We aim to respond to all inquiries within 24 hours.</p>
+        
+        <div class="direct-meta">
+          <p class="phone">📞 +1 (513) 252-5964</p>
+          <p class="email">✉️ fariascontracting1@gmail.com</p>
+          <p class="location">📍 Serving Cincinnati & Northern Kentucky</p>
+        </div>
+
+        <!-- Integración Omnicanal de Contacto "Stupidly Easy" -->
+        <div class="easy-cta-grid">
+          <a href="https://wa.me/15132525964?text=Hi%20Farias%20Contracting%2C%20I%20would%20like%20to%20schedule%20a%20technical%20project%20walkthrough." target="_blank" class="easy-btn btn-wa-green">
+            💬 WhatsApp Now
+          </a>
+          <a href="tel:5132525964" class="easy-btn btn-direct-phone">
+            📞 Direct Call
+          </a>
+          <a href="sms:+15132525964?body=Hi%20Farias%20Contracting,%20I'm%20interested%20in%20a%20project%20quote." class="easy-btn btn-direct-phone">
+            📱 Text Message (SMS)
+          </a>
+          <a href="mailto:fariascontracting1@gmail.com?subject=Project%20Quote%20Request" class="easy-btn">
+            ✉ Email Directly
+          </a>
+        </div>
+
+        <!-- Redes Sociales Incorporadas -->
+        <div class="social-links-wrap">
+          <p>Follow Our Craft</p>
+          <div class="social-flex">
+            <a href="https://facebook.com" target="_blank" class="social-item">Facebook</a>
+            <a href="https://instagram.com" target="_blank" class="social-item">Instagram</a>
+            <a href="https://linkedin.com" target="_blank" class="social-item">LinkedIn</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="contact-form-side">
+        <form class="quote-form" id="form">
+          <!-- Active Web3Forms Access Key -->
+          <input type="hidden" name="access_key" value="7b9f495d-37fe-48d5-962d-6b1087702b74" />
+          
+          <!-- Invisible Honeypot Spam Protection -->
+          <input type="checkbox" name="botcheck" style="display: none;" />
+
+          <div class="form-row-2">
+            <input type="text" name="First Name" placeholder="First Name" required />
+            <input type="text" name="Last Name" placeholder="Last Name" required />
+          </div>
+          <input type="text" name="Email or Phone" placeholder="Email or Phone" required />
+          <textarea name="Project Details" rows="4" placeholder="Project Details" required></textarea>
+          
+          <button type="submit" class="btn-submit" id="btn-submit">Send Request</button>
+          <span class="form-disclaimer">Your information is kept strictly confidential.</span>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Area Map Section -->
+  <section class="map-section">
+    <div class="section-title-wrap">
+      <h2 class="section-headline">OUR SERVICE AREA</h2>
+      <p class="section-subtext">Proudly serving Cincinnati & Northern Kentucky.</p>
+    </div>
+    <div class="map-container">
+      <iframe  
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d99043.27218684784!2d-84.60447348911739!3d39.043516719119634!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8841b1579be4063b%3A0xe54d24263ffcf701!2sNorthern%20Kentucky%2C%20KY!5e0!3m2!1sen!2sus!4v1710000000000!5m2!1sen!2sus" 
+        width="100%" 
+        height="450" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+    <!-- Google My Business Link Integration -->
+    <div class="gmb-strip">
+      <div>
+        <span style="color: var(--gold-premium); font-size:1.1rem;">★★★★★</span>
+        <h4>Verified on Google My Business</h4>
+        <p>Check out real reviews from local homeowners who trusted us with their asset.</p>
+      </div>
+      <a href="https://search.google.com/local/reviews?placeid=ChIJU2afUCuxQYgRDiXFz1ElEOU" target="_blank" class="gmb-btn">View Reviews</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <p>Service Area — Cincinnati & Northern Kentucky</p>
+    <p class="copyright">&copy; 2026 Farias Contracting LLC. All rights reserved.</p>
+  </footer>
+
+  <!-- Fixed Luxury Client-Side AI Assistant Chat Interface -->
+  <div class="ai-chat-bubble" onclick="toggleChat()">💬</div>
+  <div id="ai-chat-box" class="ai-chat-window">
+    <div class="chat-header">
+      <h4>Farias Contracting Consulting Bot</h4>
+      <span onclick="toggleChat()" style="cursor:pointer; font-weight:700;">✕</span>
+    </div>
+    <div id="chat-conversation" class="chat-body">
+      <div class="chat-message msg-bot">
+        Welcome to Farias Contracting LLC. ✦<br><br>I am your smart estimator bot. I am fully trained to answer questions regarding our multi-million dollar liability insurance, licensing, warranties, project scheduling, handyman services, or when we can come visit for an inspection. How can I help you today?
+      </div>
+    </div>
+    <div class="chat-footer">
+      <input type="text" id="chat-user-msg" class="chat-input" placeholder="Ask about insurance, sqft pricing, walkthroughs..." onkeydown="handleChatKey(event)">
+      <button onclick="sendChatMessage()" class="chat-send-btn">Ask</button>
+    </div>
+  </div>
+
+  <!-- JavaScript Base Unificada y Controladores Interactivos -->
+  <script>
+    // 1. Manejo del Formulario Original Web3Forms (Intacto)
+    const form = document.getElementById('form');
+    const submitBtn = document.getElementById('btn-submit');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      submitBtn.innerText = "Sending...";
+      submitBtn.disabled = true;
+
+      const formData = new FormData(form);
+      const object = Object.fromEntries(formData);
+      const json = JSON.stringify(object);
+
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: json
+      })
+      .then(async (response) => {
+        let json = await response.json();
+        if (response.status == 200) {
+          window.location.href = "thank-you.html";
+        } else {
+          console.log(response);
+          alert(json.message || "Something went wrong. Please try again.");
+          submitBtn.innerText = "Send Request";
+          submitBtn.disabled = false;
+        }
+      })
+      .catch(error => {
+        console.log(error);
+        alert("Form submission failed. Please check your internet connection.");
+        submitBtn.innerText = "Send Request";
+        submitBtn.disabled = false;
+      });
+    });
+
+    // 2. Controlador de la Calculadora de Pies Cuadrados
+    const projectSelect = document.getElementById('project-type');
+    const areaInput = document.getElementById('sqft-area');
+    const totalDisplay = document.getElementById('project-total');
+
+    function calculateProjectCost() {
+      const option = projectSelect.options[projectSelect.selectedIndex];
+      const rate = parseFloat(option.getAttribute('data-rate'));
+      const area = parseFloat(areaInput.value) || 0;
+      const total = (rate * area).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      totalDisplay.textContent = `$${total}`;
+    }
+    projectSelect.addEventListener('change', calculateProjectCost);
+    areaInput.addEventListener('input', calculateProjectCost);
+
+    function sendContractingQuote() {
+      const option = projectSelect.options[projectSelect.selectedIndex];
+      const area = areaInput.value;
+      const total = totalDisplay.textContent;
+      const message = `Hi Farias Contracting, I calculated a baseline cost estimate on your website:\n\n🔨 Project: ${option.value}\n📐 Estimated Area: ${area} SqFt\n💵 Projected Base Investment: ${total}\n\nI would like to schedule an inspection walkthrough to review my space. Let me know your availability.`;
+      window.open(`https://wa.me/15132525964?text=${encodeURIComponent(message)}`, '_blank');
+    }
+
+    // 3. Sistema del Widget de Chat de Inteligencia Artificial
+    function toggleChat() {
+      const chatBox = document.getElementById('ai-chat-box');
+      chatBox.style.display = (chatBox.style.display === 'none' || chatBox.style.display === '') ? 'flex' : 'none';
+    }
+
+    // Dataset completo de entrenamiento de 50+ preguntas de negocio mapeadas
+    const contractingKnowledgeBase = [
+      { keywords: ["costo", "proyecto", "cost", "price", "precio", "servicio", "how much"], response: "The final cost depends entirely on your square footage and project complexity. Use our **Project Cost Estimator** on this page to run instant calculations, or contact us directly for an exact line-item blueprint quote." },
+      { keywords: ["estimado gratis", "estimacion", "free estimate", "presupuesto gratis", "walkthrough"], response: "Yes, all initial on-site technical evaluations, blueprints reviews, and diagnostic walk-through appointments are **100% free** with absolutely no obligation." },
+      { keywords: ["factores precio", "afecta precio", "price factors"], response: "Prices are driven by total square footage, complexity of architectural prep work (like Level 5 drywall finishes), structural alterations, and your choice of premium materials." },
+      { keywords: ["financiamiento", "financiar", "financing", "credito"], response: "We structure fair payment schedules mapped to construction milestones. For corporate clients or repeat property management partners, we can review commercial credit lines upon approval." },
+      { keywords: ["igualar cotizacion", "mejorar precio", "match quote", "competencia"], response: "Rather than cutting corners to match unrealistic low-ball quotes, we ensure unmatched technical value-for-money, certified premium materials, and complete multi-million dollar liability security." },
+      { keywords: ["cargos ocultos", "tarifas ocultas", "hidden fees"], response: "Farias Contracting guarantees zero hidden fees. Every signed estimate is transparently detailed down to materials, specialized labor, and field oversight management." },
+      { keywords: ["calendario de pago", "como se paga", "payment schedules"], response: "We utilize milestone-based payments: a secure mobilization deposit to lock dates and secure certified materials, followed by installment tranches only as progressive work is verified and approved by you." },
+      { keywords: ["presupuesto limitado", "ajustar presupuesto", "budget"], response: "Absolutely. We can consult on value engineering, alternate high-durability materials, or map out a phased roadmap to deliver solid results within your comfortable budget parameters." },
+      { keywords: ["aumento de costo", "costos aumentan", "costs increase"], response: "If unforeseen structural defects are hidden behind walls, work stops immediately. We explain the scenario transparently and issue an official **Change Order** detailing exact pricing. We never spend an extra dollar without your signature." },
+      { keywords: ["deposito", "anticipo", "require deposit"], response: "Yes, a standard mobilization deposit is required upon scheduling to confirm your project window, file municipal building permits, and lock down certified material allocations." },
+      { keywords: ["especializan", "tipos de proyecto", "specialize", "projects"], response: "We specialize in **Professional Interior/Exterior Painting, Structural Remodeling, Engineered Level-5 Drywall, Code-Compliant Electrical Solutions, and Custom Home & Handyman Services**." },
+      { keywords: ["residencial", "comercial", "residential", "commercial"], response: "Yes, our technicians handle high-end residential remodeling as well as commercial layout fit-outs and ongoing property portfolio maintenance with full compliance." },
+      { keywords: ["diseños personalizados", "custom designs", "a medida"], response: "Custom execution is our pride. We craft custom built-ins, modern architectural trim, high-end tiling work, and bespoke room extensions tailored completely to your style." },
+      { keywords: ["design build", "diseño y construccion"], response: "We provide design-build support by interpreting your concept layouts, planning code compliance, and executing the physical craftsmanship under a single unified line of communication." },
+      { keywords: ["reparaciones de emergencia", "emergencia", "emergency"], response: "For commercial contracts and regular residential accounts, we prioritize rapid-response repair crews to handle acute electrical or structural issues safely." },
+      { keywords: ["permisos", "permits", "planos"], response: "We manage the administrative heavy lifting, submitting technical blueprints and coordinating field inspections with building authorities across both Ohio and Kentucky." },
+      { keywords: ["subcontratan", "subcontract"], response: "The vast majority of our work is performed by our trusted, highly vetted in-house master craftsmen. Any outside specialty engineering partners operate under our strict supervision and complete insurance umbrella." },
+      { keywords: ["casas ocupadas", "negocios abiertos", "remodelar ocupado"], response: "Yes, we specialize in staging work zones cleanly with dust-containment sealing and offering flexible hours so your family or business stays operational with zero disruption." },
+      { keywords: ["materiales recomiendan", "materials"], response: "We strictly recommend code-certified structural lumber, impact/moisture-resistant drywall, and premium Low-VOC commercial coatings like Sherwin-Williams." },
+      { keywords: ["garantia", "warranties", "duracion obra"], response: "Every piece of tradecraft we execute comes backed by a **written workmanship warranty** embedded right into your legal contract for total piece of mind." },
+      { keywords: ["cuando pueden empezar", "cuando empiezan", "start", "when"], response: "Our availability shifts dynamically, but typically we can move crews and materials to your site within **7 to 14 business days** once contracts are signed and permits clear." },
+      { keywords: ["cuanto tardara", "cuanto tiempo", "duration", "take", "long"], response: "Timelines are estimated with precision based on square footage. Standard remodels wrap cleanly within **2 to 4 weeks**, with guaranteed completion dates locked in writing." },
+      { keywords: ["retrasos", "demoras", "delay"], response: "Delays are typically caused by structural surprises uncovered behind old walls, delayed municipal permit approvals, or weather windows for exterior deck and coating jobs." },
+      { keywords: ["fines de semana", "sabados", "domingos", "weekends"], response: "Yes, we can mobilize field shifts over weekends if your commercial timeline demands off-hours work or if a residential timeline requires accelerated completion." },
+      { keywords: ["actualizaciones", "reportes de progreso", "updates"], response: "Your assigned field manager provides consistent progress updates and step-by-step photos, ensuring you stay close to the project without needing to be on-site." },
+      { keywords: ["licencia", "licenciado", "licensed"], response: "Farias Contracting LLC is a legally registered corporate entity in the state of Kentucky, licensed to perform general contracting trades safely and legally." },
+      { keywords: ["seguro", "asegurado", "insured", "liability", "insurance"], response: "We carry **$2,000,000 USD in Commercial General Liability Insurance** alongside complete Workers' Compensation to ensure maximum legal safety for your asset." },
+      { keywords: ["bonded", "fianza"], response: "Yes, we maintain solid active commercial bonding compliance to provide an absolute multi-tier guarantee across all high-value contracts." },
+      { keywords: ["años de experiencia", "cuantos años", "business years", "experience"], response: "We bring **15+ years of elite tradecraft experience** to the field, navigating residential and commercial remodeling with precision." },
+      { keywords: ["referencias", "references"], response: "We are glad to share direct contact info for structural engineers, property portfolio managers, and local homeowners who consistently trust us with their spaces." },
+      { keywords: ["opiniones", "reviews", "google my business", "gmb"], response: "Our field record speaks for itself. Click our **Google My Business** link inside the map section of our page to view five-star client evaluations live." },
+      { keywords: ["ejemplos de trabajo", "fotos", "portafolio", "previous work"], response: "Browse our dynamic 'Proven Results' grid right above to check out our flawless painting, drywall, and deck transitions, or request an expanded project log from your manager." },
+      { keywords: ["proyectos similares", "hecho esto antes"], response: "Unquestionably. Over fifteen years, we have mastered identical scopes in premium kitchens, flawless basement drywalling, and advanced light commercial refits." },
+      { keywords: ["quien supervisa", "supervisor", "supervise"], response: "Your job is monitored on the ground by a dedicated **Field Project Manager** who enforces strict OSHA safety rules, architectural precision, and blueprint tracking." },
+      { keywords: ["punto de contacto", "point of contact"], response: "Yes, you receive one direct point of contact from quote to completion. No corporate runarounds, just clear accountability." },
+      { keywords: ["como se comunican", "communication"], response: "We connect smoothly via phone, direct email, and dedicated WhatsApp threads, ensuring you get clear milestones updates regularly." },
+      { keywords: ["change orders", "orden de cambio"], response: "Any mid-project changes you request are processed via clear, line-item written Change Orders outlining cost and timeline adjustments prior to any execution." },
+      { keywords: ["añadir trabajo", "trabajo en medio"], response: "You can expand the scope at any point. Your project manager will instantly deliver an alternate milestone breakdown so we can merge it smoothly into production." },
+      { keywords: ["marcas de materiales", "brands"], response: "We trust industrial-grade brands including Sherwin-Williams, professional structural fasteners, and high-performance trade compounds for lasting quality." },
+      { keywords: ["elegir materiales", "propios materiales"], response: "Yes, while we supply highly rated structural materials, you retain complete freedom to handpick and purchase custom aesthetic finishes like fixtures, unique tile or custom lighting." },
+      { keywords: ["aseguran calidad", "ensure quality"], response: "We run strict quality check gates at every construction step—from structural framing to final Level-5 mud sanding—guaranteeing perfect finishes before paint hits the wall." },
+      { keywords: ["algo falla", "despues de terminar", "falla"], response: "If an installation defect shows up post-handover, our **written contract warranty** triggers immediate service. Your manager will deploy a repair crew out to fix it at zero cost." },
+      { keywords: ["grandes proyectos", "proyectos comerciales", "large commercial"], response: "Yes, we possess the commercial mobilization capability, specialized tooling, and high-tier $2M insurance backing required to bid and execute complex commercial fit-outs." },
+      { keywords: ["property managers", "administradores de propiedades", "inmobiliarias"], response: "We work directly with property managers to streamline apartment turnarounds and structural upgrades, keeping assets highly profitable with quick turn times." },
+      { keywords: ["coi", "certificado de seguro", "certificates of insurance"], response: "Absolutely. We issue official Certificates of Insurance (COI) matching your company's exact requirements before any work starts on your lot." },
+      { keywords: ["osha", "cumplimiento osha"], response: "Our field operations strictly comply with all **OSHA safety standards**, preventing liability issues and ensuring clean, risk-managed workspaces." },
+      { keywords: ["union", "prevailing wage", "sindicato"], response: "We are structured to seamlessly adapt to corporate bidding mandates, including prevailing wage reporting structures and union project alignments as required." },
+      { keywords: ["arquitectos", "ingenieros", "architects", "engineers"], response: "We sync flawlessly with your architectural plans and structural engineers, translating blueprints into clean, physical execution without errors." },
+      { keywords: ["cronograma antes de firmar", "project schedule"], response: "Yes, along with your line-item quote, we supply a clear critical-path timeline map so your corporate board can verify tracking steps before signing." },
+      { keywords: ["porque elegirlos", "competidores", "competitors"], response: "Clients choose us over corporate outfits because we deliver **honest tradesmanship, uncompromised preparation work, multi-million dollar asset safety, and direct owner accountability**." },
+      { keywords: ["cuando podria venir a revisar", "cuando revisa", "venir a revisar", "revisar planos", "visita", "inspeccion"], response: "We can schedule a walkthrough right away! Use our **Contact Form** or click the **WhatsApp Direct** button below to drop your address, and we will lock in a time to inspect your space." },
+      { keywords: ["cincinnati", "ohio", "cincy", "nky", "kentucky", "fort wright"], response: "Our main central staging office is located in **Fort Wright, KY**, giving us quick mobilization reach to homeowners and businesses throughout the entire **Cincinnati, OH and Northern Kentucky** metro area." }
+    ];
+
+    function handleChatKey(event) { if (event.key === 'Enter') sendChatMessage(); }
+
+    function sendChatMessage() {
+      const input = document.getElementById('chat-user-msg');
+      const text = input.value.trim();
+      if (!text) return;
+
+      const conversation = document.getElementById('chat-conversation');
+
+      const userMsgDiv = document.createElement('div');
+      userMsgDiv.className = 'chat-message msg-user';
+      userMsgDiv.textContent = text;
+      conversation.appendChild(userMsgDiv);
+      input.value = '';
+      conversation.scrollTop = conversation.scrollHeight;
+
+      const typingDiv = document.createElement('div');
+      typingDiv.className = 'chat-message msg-bot';
+      typingDiv.id = 'typing-indicator';
+      typingDiv.innerHTML = "Processing architectural query...";
+      conversation.appendChild(typingDiv);
+      conversation.scrollTop = conversation.scrollHeight;
+
+      setTimeout(() => {
+        const indicator = document.getElementById('typing-indicator');
+        if (indicator) indicator.remove();
+
+        const botMsgDiv = document.createElement('div');
+        botMsgDiv.className = 'chat-message msg-bot';
+        botMsgDiv.innerHTML = getContractingResponse(text);
+        conversation.appendChild(botMsgDiv);
+        conversation.scrollTop = conversation.scrollHeight;
+      }, 600);
+    }
+
+    // Algoritmo Avanzado de Coincidencias (Matching Engine)
+    function getContractingResponse(userQuery) {
+      const normalizedQuery = userQuery.toLowerCase()
+        .replace(/[.,\/#!$%\^&\*;:{}=\-_`~()?"']/g, "")
+        .normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+      const queryWords = normalizedQuery.split(/\s+/);
+      let bestMatchIndex = -1;
+      let highestScore = 0;
+
+      for (let i = 0; i < contractingKnowledgeBase.length; i++) {
+        let score = 0;
+        const keywords = contractingKnowledgeBase[i].keywords;
+
+        for (let word of queryWords) {
+          for (let keyword of keywords) {
+            const normalizedKeyword = keyword.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+            if (word === normalizedKeyword || normalizedKeyword.includes(word) && word.length > 3) {
+              score += 2;
+            } else if (normalizedQuery.includes(normalizedKeyword)) {
+              score += 1;
+            }
+          }
+        }
+        if (score > highestScore) {
+          highestScore = score;
+          bestMatchIndex = i;
+        }
+      }
+
+      if (highestScore > 1 && bestMatchIndex !== -1) {
+        return contractingKnowledgeBase[bestMatchIndex].response;
+      }
+
+      return "Your query requires direct consultation with a project field manager. ✦<br><br>You can ask about:<br>" +
+             "• Our **$2,000,000 insurance** coverage & business licenses.<br>" +
+             "• Standard **square foot rates** for painting or drywall.<br>" +
+             "• Scheduling a free **walkthrough** inspection at your property.<br>" +
+             "• Our **Home & Handyman** premium repair services.<br><br>" +
+             "Or, connect directly with our field desk at **(513) 252-5964** 📞 for fast assistance.";
+    }
+  </script>
+
+</body>
+</html>
